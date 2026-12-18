@@ -1,17 +1,25 @@
-# randevu
+# Randevu: Berber / Kuaför Randevu Uygulaması
 
-A new Flutter project.
+İşletme sahibinin randevularını yönettiği, **Flutter** ile yazılmış mobil uygulama.
 
-## Getting Started
+## Özellikler
 
-This project is a starting point for a Flutter application.
+- **Ana ekran:** sıradaki müşteri kartı ve günün özeti
+- **Yeni randevu:** hafta, gün, saat ve hizmet seçimi; müşteri adı ve telefonu
+- **Takvim:** günlük program, tatil ya da özel gün istisnaları
+- **Hizmet yönetimi:** hizmet listesi ve süreleri
+- **Çalışma saatleri:** gün bazında açılış ve kapanış
+- **Bildirimler:** randevu hatırlatmaları
+- **Müşteriye ulaşma:** tek dokunuşla arama ve mesaj
+- Bütün veriler cihazda **SQLite** ile saklanır, internet gerekmez.
 
-A few resources to get you started if this is your first Flutter project:
+## Teknolojiler
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter · Dart · Provider · sqflite · flutter_local_notifications · intl · google_fonts
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Çalıştırma
+
+```bash
+flutter pub get
+flutter run
+```
